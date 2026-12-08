@@ -1941,14 +1941,14 @@ Print one per house. Score 1 (bad) to 5 (great); write ages and costs.
 - **Appraisal gap:** The difference between the contract price and a lower appraised value.
 - **Appraisal waiver (value acceptance):** A lender's automated decision to accept the price without a full appraisal on some conventional loans.
 - **APR (Annual Percentage Rate):** A yearly rate that includes the interest rate plus certain loan fees, used to compare total loan cost.
-- **ASHI (American Society of Home Inspectors):** A professional association of home inspectors with published standards of practice.
 - **Asbestos:** A mineral fiber in some older building materials; hazardous when disturbed.
+- **ASHI (American Society of Home Inspectors):** A professional association of home inspectors with published standards of practice.
 
 ### B
 
-- **Belly (sewer):** A sagging section of pipe that holds water and debris.
 - **Balloon payment:** A large lump sum due at the end of some loans.
 - **Basis (cost basis):** Your purchase price plus certain costs and capital improvements; used to compute gain when you sell.
+- **Belly (sewer):** A sagging section of pipe that holds water and debris.
 - **Binder (insurance):** Temporary proof of homeowner's insurance coverage until the policy is issued.
 - **Buyer agreement (buyer-broker agreement):** A written contract between you and your agent stating services, term and compensation; required before touring with MLS-participant Realtors since August 2024.
 - **Buyer's agent:** A real estate agent who represents the buyer.
@@ -1977,11 +1977,11 @@ Print one per house. Score 1 (bad) to 5 (great); write ages and costs.
 
 ### D
 
-- **Debt-to-income ratio (DTI):** Monthly debt payments divided by gross monthly income; front-end counts housing only, back-end counts all debts.
 - **Data plate:** The label on an appliance or system showing manufacturer, model and serial number (which often encodes the manufacture date).
+- **Debt-to-income ratio (DTI):** Monthly debt payments divided by gross monthly income; front-end counts housing only, back-end counts all debts.
 - **Deed:** The legal document that transfers ownership.
-- **Deed of trust:** A security instrument used instead of a mortgage in some states, involving a trustee.
 - **Deed-in-lieu of foreclosure:** Giving the home back to the lender voluntarily to avoid foreclosure.
+- **Deed of trust:** A security instrument used instead of a mortgage in some states, involving a trustee.
 - **Desktop Underwriter (DU):** Fannie Mae's automated underwriting system.
 - **Discount point:** Prepaid interest (1% of the loan) paid at closing to lower the rate.
 - **Dodd-Frank Act:** The 2010 financial reform law that created the CFPB and ability-to-repay rules.
@@ -2045,9 +2045,9 @@ Print one per house. Score 1 (bad) to 5 (great); write ages and costs.
 ### I
 
 - **IC3 (Internet Crime Complaint Center):** The FBI's site for reporting online fraud, including wire fraud.
-- **InterNACHI (International Association of Certified Home Inspectors):** A home inspector association with consumer resources and a standards of practice.
 - **Index (ARM):** The market rate an ARM follows, such as SOFR.
 - **Inspection contingency (due diligence period):** Time to inspect and negotiate or cancel.
+- **InterNACHI (International Association of Certified Home Inspectors):** A home inspector association with consumer resources and a standards of practice.
 - **Itemizing:** Claiming specific deductions (like mortgage interest) instead of the standard deduction.
 
 ### J
@@ -2065,18 +2065,18 @@ Print one per house. Score 1 (bad) to 5 (great); write ages and costs.
 - **Lien:** A legal claim against property for a debt.
 - **Listing agent:** The agent who represents the seller.
 - **Loan Estimate (LE):** The standardized three-page form showing estimated loan terms and costs, due within three business days of application.
-- **Loan-to-value (LTV):** Loan amount divided by the lesser of price or appraised value.
 - **Loan modification:** A permanent change to loan terms to make payments affordable.
+- **Loan-to-value (LTV):** Loan amount divided by the lesser of price or appraised value.
 - **Loss mitigation:** A servicer's options to help a struggling borrower avoid foreclosure.
 
 ### M
 
 - **Margin (ARM):** The fixed amount added to the index to set an ARM's rate.
+- **MLS (Multiple Listing Service):** The shared database of homes for sale used by agents.
 - **Mortgage:** A loan secured by real estate; also the document that creates the lien.
 - **Mortgage broker:** A licensed intermediary who shops loans from multiple wholesale lenders.
 - **Mortgage Credit Certificate (MCC):** A federal tax credit for part of mortgage interest, issued through some state and local agencies.
 - **Mortgage insurance premium (MIP):** FHA's mortgage insurance, with upfront and annual parts.
-- **MLS (Multiple Listing Service):** The shared database of homes for sale used by agents.
 
 ### N
 
@@ -2089,8 +2089,8 @@ Print one per house. Score 1 (bad) to 5 (great); write ages and costs.
 ### O
 
 - **OptOutPrescreen.com:** The official site to opt out of prescreened credit and insurance offers.
-- **Overlay:** A lender's own requirement stricter than the program's (for example, a higher minimum score).
 - **Origination charges:** What the lender charges to make the loan (Section A of the Loan Estimate).
+- **Overlay:** A lender's own requirement stricter than the program's (for example, a higher minimum score).
 - **Owner's title insurance:** A one-time policy protecting the buyer against covered title defects.
 
 ### P
@@ -2098,13 +2098,13 @@ Print one per house. Score 1 (bad) to 5 (great); write ages and costs.
 - **pCi/L (picocuries per liter):** The unit used to measure radon in air.
 - **PFAS (per- and polyfluoroalkyl substances):** Persistent synthetic chemicals tested for in some private wells.
 - **PITI:** Principal, interest, taxes and insurance: the core monthly housing payment.
-- **PMMS (Primary Mortgage Market Survey):** Freddie Mac's weekly survey of average mortgage rates.
 - **PMI (Private Mortgage Insurance):** Insurance on conventional loans with less than 20% down; cancellable.
+- **PMMS (Primary Mortgage Market Survey):** Freddie Mac's weekly survey of average mortgage rates.
 - **Points:** See Discount point.
 - **Pre-approval:** A lender's conditional commitment based on verified credit and documents.
-- **Pre-qualification:** An informal estimate based on what you tell a lender.
 - **Prepaids:** Costs paid in advance at closing, such as insurance premium and daily interest.
 - **Prepayment penalty:** A fee for paying off a loan early; uncommon on mainstream mortgages today.
+- **Pre-qualification:** An informal estimate based on what you tell a lender.
 - **Principal:** The amount borrowed, or the part of a payment that reduces it.
 
 ### R
@@ -2137,18 +2137,18 @@ Print one per house. Score 1 (bad) to 5 (great); write ages and costs.
 ### T
 
 - **Title:** Legal ownership of property.
-- **Tri-merge credit report:** A mortgage credit report combining data and scores from all three bureaus.
 - **Title commitment:** The title company's report of what it found and what must be cleared before it will insure.
 - **Title insurance:** Insurance against covered defects in title; lender's and owner's policies.
 - **Total Interest Percentage (TIP):** On the Loan Estimate, the total interest over the loan's life as a percentage of the loan amount.
 - **Townhouse:** An attached home, often with an HOA.
 - **TRID (TILA-RESPA Integrated Disclosure) rule:** The CFPB rule creating the Loan Estimate and Closing Disclosure (TILA: Truth in Lending Act; RESPA: Real Estate Settlement Procedures Act).
 - **Trigger lead:** A credit bureau's sale of the fact that you applied for a mortgage to other lenders; restricted since March 2026.
+- **Tri-merge credit report:** A mortgage credit report combining data and scores from all three bureaus.
 
 ### U
 
-- **Underwritten pre-approval:** A pre-approval where an underwriter has already reviewed your documents, making it stronger.
 - **Underwriter / underwriting:** The lender's review and approval of your loan file.
+- **Underwritten pre-approval:** A pre-approval where an underwriter has already reviewed your documents, making it stronger.
 - **USDA loan:** A mortgage guaranteed by USDA Rural Development for eligible areas and incomes, with 0% down.
 - **Utilization (credit):** Card balances divided by credit limits.
 
