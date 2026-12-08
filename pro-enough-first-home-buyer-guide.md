@@ -1309,7 +1309,7 @@ If something's wrong, talk to your agent before you sign. Options include a repa
 Read what you sign. The note and mortgage are the big two; the settlement agent should explain them. Ask about anything that doesn't match the CD. Once everything is signed and funded, the deed and mortgage are **recorded** with the county, and you get the keys (unless your contract gives the seller possession for a few days).
 
 > [!TIP]
-> **Schedule closing earlier in the day and earlier in the month if you can.** A morning closing leaves time to fix a funding hiccup the same day. And because you prepay daily interest from closing day to the end of that month, closing late in the month means less cash needed at closing. It's not a saving, just a timing difference: you pay that interest either way.
+> **Schedule closing earlier in the day and earlier in the week if you can.** A morning closing on a Monday through Thursday leaves time to fix a funding or recording hiccup without getting stuck over a weekend. As for time of the month: closing earlier in the month avoids the end-of-month rush at lenders and title companies, while closing late in the month means less prepaid daily interest at the table (fewer days left in the month). That interest difference isn't a real saving, just timing—you pay it either way.
 
 > **Try It Yourself (10 mins):** Download the CFPB's sample Closing Disclosure. Find "Cash to Close" on page 1 and the "Calculating Cash to Close" table on page 3, and trace how earnest money and seller credits reduce the amount.
 
