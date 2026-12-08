@@ -1,6 +1,6 @@
 # Contributing to The "Pro Enough" First-Time Home Buyer's Guide
 
-Thanks for helping make this guide better! It's written for students and young engineers, so every fix you send helps someone who is just starting out.
+Thanks for helping make this guide better! It's written for everyday first-time home buyers, so every fix you send helps someone navigate the biggest purchase of their life.
 
 ## The quickest ways to help
 
