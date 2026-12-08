@@ -15,7 +15,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "code"))
-from mortgage_math import monthly_payment, amortize, max_price  # noqa: E402
+from mortgage_math import monthly_payment, amortize, max_price, pmi_drop_month  # noqa: E402
 
 BLUE, RED, GREEN, INK = "#2563eb", "#dc2626", "#16a34a", "#0f172a"
 AMBER, GRAY, PURPLE = "#d97706", "#94a3b8", "#7c3aed"
@@ -41,20 +41,19 @@ def fig_rent_vs_buy():
     loan = price - down
     rent0, rent_growth, appr, opp = 2_150, 0.03, 0.03, 0.04
     buy_close, sell_cost, maint = 0.03 * price, 0.07, 0.015
-    yrs = np.arange(1, 11)
+    yrs = np.arange(1, 18)
     rent_cum, buy_net = [], []
     sched = list(amortize(loan, rate, 30))
+    m78 = pmi_drop_month(loan, rate, 30, price, 0.78)
     for y in yrs:
         rent_cum.append(sum(rent0 * 12 * (1 + rent_growth) ** k for k in range(y)))
         interest = sum(r[2] for r in sched[: y * 12])
-        bal = sched[y * 12 - 1][4]
         value = price * (1 + appr) ** y
         carry = sum(price * (1 + appr) ** k * (0.011 + maint) + 160 * 12 for k in range(y))
-        pmi = loan * 0.005 * y
+        pmi = loan * 0.005 / 12 * min(y * 12, m78)
         lost_return = down * ((1 + opp) ** y - 1)
-        equity_gain = value * (1 - sell_cost) - bal - down   # what selling gives back beyond down payment
-        buy_net.append(buy_close + interest + carry + pmi + lost_return - equity_gain
-                       + (price - down - loan))
+        net_price_gain = value * (1 - sell_cost) - price   # appreciation minus selling costs
+        buy_net.append(buy_close + interest + carry + pmi + lost_return - net_price_gain)
     fig, ax = plt.subplots(figsize=(6.5, 3.5))
     ax.plot(yrs, rent_cum, color=BLUE, lw=2.5, marker="o", label="Renting: total rent paid")
     ax.plot(yrs, buy_net, color=RED, lw=2.5, marker="s", label="Buying: net cost if you sell that year")
