@@ -482,7 +482,7 @@ The best thing about PMI: **it ends**. Under the federal **Homeowners Protection
 
 - You can **ask to cancel** PMI once your balance is scheduled to reach (or you pay it down to) **80%** of the home's original value, if you're current on payments and meet the lender's requirements (they may require a good payment history and evidence the value hasn't dropped).
 - It **ends automatically** when the balance is scheduled to reach **78%** of the original value, if you're current.
-- It also must end at the midpoint of the loan term, regardless.
+- It also must end after the midpoint of the amortization period (e.g., month 180 of a 30-year loan), as long as you're current on payments.
 
 "Original value" generally means the lesser of the purchase price or the appraised value at purchase. Many lenders also allow removal based on a new appraisal if your home has appreciated or you've made improvements, under their own rules (typically requiring you've held the loan for a minimum time).
 
