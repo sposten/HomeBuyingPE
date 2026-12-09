@@ -1265,7 +1265,7 @@ Under TRID, your lender must ensure you receive the **Closing Disclosure (CD)**,
 - Your seller credit, prorated property taxes and HOA dues.
 - Your name spelling and property address.
 
-A new three-business-day waiting period is required only for three changes: the APR becomes inaccurate beyond TRID's tolerance (generally more than 1/8 of a percentage point up *or* down for a standard fixed-rate loan, or 1/4 of a point for an irregular loan), the loan product changes (for example, fixed to adjustable), or a prepayment penalty is added. Other changes can be corrected without restarting the clock. The CFPB's Closing Disclosure explainer walks through every line.
+A new three-business-day waiting period is required only for three changes: the APR becomes inaccurate beyond TRID's tolerance (generally more than 1/8 of a percentage point for a regular loan, or 1/4 of a point for an irregular one; an APR that drops only because the finance charge dropped is usually still treated as accurate), the loan product changes (for example, fixed to adjustable), or a prepayment penalty is added. Other changes can be corrected without restarting the clock. The CFPB's Closing Disclosure explainer walks through every line.
 
 ```mermaid
 sequenceDiagram
@@ -1736,7 +1736,7 @@ flowchart TD
 | **Insurance quote is far higher than expected, or nobody will write a policy** | Roof age, location risk, claims history | Get quotes from more insurers or an independent agent; ask about roof certification or mitigation discounts; use an insurance contingency if you have one; recompute DTI |
 | **Title problem** | Unreleased old lien, missing heir, survey issue | The seller and title company usually must clear it; it may delay closing; ask for an extension in writing |
 | **Condo project isn't eligible for your loan** | Reserves, litigation, investor concentration | Ask the lender about other loan programs; use your HOA document or financing contingency |
-| **Closing Disclosure has errors** | Missing credits, wrong fees, wrong names | Flag it immediately; most corrections don't restart the three-day clock unless the APR becomes inaccurate beyond tolerance (up or down), the loan product changes or a prepayment penalty is added |
+| **Closing Disclosure has errors** | Missing credits, wrong fees, wrong names | Flag it immediately; most corrections don't restart the three-day clock unless the APR becomes inaccurate beyond tolerance, the loan product changes or a prepayment penalty is added |
 | **Wiring instructions "changed"** | Fraud attempt | Don't wire. Call the title company at a verified number; report to ic3.gov (§28) |
 | **Final walk-through shows damage or missing items** | Moving damage; seller took fixtures | Document with photos; negotiate a repair, credit, or escrow holdback before signing (§29) |
 | **Closing is delayed** | Lender, title, seller's move or payoff | Confirm your lock, your rate-extension costs, your lease end date and movers; get a written extension |
