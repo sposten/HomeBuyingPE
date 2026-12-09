@@ -622,10 +622,10 @@ sequenceDiagram
     participant B as Buyer
     participant L as Lender
     participant U as Underwriter
-    B->>L: Application and documents
-    L->>B: Loan Estimate within 3 business days
-    L->>B: Pre-approval letter
-    B->>L: Accepted purchase contract
+    B->>L: Pre-approval info and documents
+    L->>B: Pre-approval letter and fee worksheets
+    B->>L: Accepted purchase contract (property address)
+    L->>B: Official Loan Estimate within 3 business days
     L->>U: Full file, appraisal, title
     U->>B: Conditions (more documents)
     B->>U: Conditions cleared
@@ -1370,23 +1370,23 @@ When their lender pulls credit at pre-approval, Priya's middle score is 752 and 
 
 They book an hour with a HUD-approved housing counselor and take the agency's homebuyer education course online. The counselor checks their state HFA's programs: with \$132,000 of household income, they're **above the income limit** for their county's down payment assistance. Not every couple qualifies, and that's fine; the counselor's review of their budget and their questions for lenders are worth the time anyway. The counselor also suggests comparing FHA and conventional quotes. With their scores and 10% down, conventional looks better because PMI will end.
 
-#### Three Loan Estimates
+#### Comparing Three Lenders
 
-They apply with three lenders on the same morning: their **credit union**, a large **online lender**, and a **mortgage broker**. Each gets the same scenario: \$425,000 price, 10% down, 30-year fixed conventional, 45-day lock. (They don't have a house yet; for pre-approval they use a target price, and lenders issue new Loan Estimates once there's an address.)
+Before they have a house under contract, they request same-day written rate quotes and **fee worksheets** (itemized cost estimates) from three lenders for pre-approval: their **credit union**, a large **online lender**, and a **mortgage broker**. Each quotes the same scenario: \$425,000 price, 10% down, 30-year fixed conventional, 45-day lock. (Because an official TRID Loan Estimate requires a property address—§15—they compare itemized worksheets now and collect official Loan Estimates once they have an address under contract.)
 
 | | Credit union | Online lender | Broker |
 |---|---|---|---|
 | Rate | 7.000% | 6.875% | 7.125% |
 | Points | 0 | 0.5 (\$1,913) | 0 |
 | Other origination charges | \$1,200 | \$1,495 | \$1,200 |
-| Lender credit | none | none | −\$2,000 |
-| Section A total, net of credit | \$1,200 | \$3,408 | −\$800 |
+| Lender credit (Section J on an LE) | none | none | −\$2,000 |
+| Net lender charges (origination minus credit) | \$1,200 | \$3,408 | −\$800 |
 | Monthly P&I on \$382,500 | \$2,544.78 | \$2,512.75 | \$2,576.97 |
 | P&I for 5 years + net lender charges | \$153,887 | \$154,173 | \$153,818 |
 
 The surprise: over five years, the three offers are within a few hundred dollars of each other. The online lender's lower rate is "bought" with points and fees that take years to recover; the broker's higher rate pays for a credit. Over a longer horizon, the lower rate gradually wins; if they refinance in two years, the broker's offer wins.
 
-They take the online lender's Loan Estimate to their credit union, which agrees to cut its origination charge to \$700. The credit union also offers a free one-time 10-day lock extension and a local underwriting team that answers the phone. They choose the credit union and get an **underwritten pre-approval** for up to \$440,000.
+They take the online lender's written quote to their credit union, which agrees to cut its origination charge to \$700. The credit union also offers a free one-time 10-day lock extension and a local underwriting team that answers the phone. They choose the credit union and get an **underwritten pre-approval** for up to \$440,000.
 
 > [!NOTE]
 > **Why didn't they just pick the lowest rate?** Because the lowest rate came with the highest upfront cost, and they might refinance if rates fall. Comparing Section A and the "In 5 Years" box, not the headline rate, is the whole skill.
@@ -1778,7 +1778,7 @@ These checklists are designed to print. Each has a blank **Done?** column. Timel
 |---|---|---|
 | Choose target areas; drive the commute at rush hour | Both buyers | |
 | Look up flood zones and insurance quotes for typical homes | msc.fema.gov | |
-| Get Loan Estimates from at least three lenders, same day (§15) | Compare Section A and "In 5 Years" | |
+| Get same-day rate quotes and fee worksheets from 3+ lenders (§15) | Compare lender fees, points and credits | |
 | Get a pre-approval letter (ideally underwritten) | Note its expiration date | |
 | Interview two or three agents; read the buyer agreement (§17) | Compensation, term, exclusivity | |
 | Write must-haves, nice-to-haves, deal-breakers (§32) | Co-buyers write separately first | |
@@ -1820,7 +1820,7 @@ These checklists are designed to print. Each has a blank **Done?** column. Timel
 |---|---|---|---|
 | Put every deadline on a shared calendar with reminders | Day 0 | | |
 | Wire or deliver earnest money (verified instructions) | Days 1–3 | | |
-| Send contract to lender; lock rate (written confirmation) | Days 1–3 | | |
+| Send contract to lender(s); compare official Loan Estimates and lock rate | Days 1–3 | | |
 | Schedule general inspection plus specialists (sewer, radon, etc.) | Days 1–5 | | |
 | Get repair quotes; send written repair/credit request | Before inspection deadline | | |
 | Sign amendment for any agreed credit/repair | Before inspection deadline | | |
