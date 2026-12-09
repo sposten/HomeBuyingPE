@@ -62,13 +62,13 @@ The principal you pay down is *not* a cost: it's savings in a weird, illiquid ja
 
 #### The "5-Year Rule" Is a Heuristic, Not a Law
 
-Because buying and selling are expensive, you need to stay long enough for appreciation and loan paydown to cover those transaction costs. The old rule of thumb says about five years. Whether it's three years or twelve depends on rates, prices, rents and appreciation in your market.
+Because buying and selling are expensive, you need to stay long enough for appreciation and rising rents (plus declining mortgage interest as the loan pays down) to overcome those transaction costs. The old rule of thumb says about five years. Whether it's three years or fifteen depends on rates, prices, rents and appreciation in your market.
 
-![Line chart comparing cumulative rent paid with the net cost of buying if the home is sold in each year; the lines cross around year 10 in this example](figures/fig01_rent_vs_buy.svg)
+![Line chart comparing cumulative rent paid with the net cost of buying if the home is sold in each year; the lines cross around year 15 in this example](figures/fig01_rent_vs_buy.svg)
 
-*Figure 1. One fictional example: a \$425,000 home with 10% down at an example 7% rate, versus \$2,150 rent rising 3% a year. Assumes 3% yearly appreciation, 7% selling costs and a 4% return on the down payment if you'd invested it. Here, break-even arrives around year 10. Lower rates, higher rents or faster appreciation pull it earlier; flat prices push it out.*
+*Figure 1. One fictional example: a \$425,000 home with 10% down at an example 7% rate, versus \$2,150 rent rising 3% a year. Assumes 3% yearly appreciation, 7% selling costs, PMI ending automatically at 78% LTV and a 4% return on the down payment if you'd invested it. Here, break-even arrives around year 15. Lower rates, higher rents or faster appreciation pull it earlier; flat prices push it out.*
 
-Notice how the buy line starts high: closing costs and the selling cost you'd pay if you left in year one. That's the "toll" you pay to enter and exit ownership. The CFPB's and many banks' rent-vs-buy calculators let you plug in your own numbers; so does the script in §16.
+Notice how the buy line starts high: closing costs and the selling cost you'd pay if you left in year one. That's the "toll" you pay to enter and exit ownership. Online rent-vs-buy calculators (such as those from major newspapers and banks) let you plug in your own numbers, and you can inspect or tweak this chart's exact formula in `figures/make_figures.py` (while §16's script handles payments, DTI and amortization).
 
 #### The Non-Money Questions
 
@@ -1345,7 +1345,7 @@ They run `code/mortgage_math.py` with a 10% down payment, their county's roughly
 
 #### The Rent-vs-Buy Check
 
-Running Figure 1's assumptions for a \$425,000 home against their \$2,150 rent (rising 3% a year), buying breaks even around year ten at a 7% rate. That's near the edge of their horizon. Two things reassure them: their rent has risen faster than 3% in the last two renewals, and they're confident about staying. But it confirms they should **not** stretch to the top of their budget, and that a lower rate later (with a refinance) would help.
+Running Figure 1's assumptions for a \$425,000 home against their \$2,150 rent (rising 3% a year), buying doesn't break even until around year fifteen at a 7% rate. That's past their eight-to-ten-year baseline, so it's a yellow light. Two things reassure them: their rent has risen faster than 3% in the last two renewals, and they're confident about staying long-term. Still, it confirms they should **not** stretch to the top of their budget, and that refinancing later if rates fall would pull break-even much closer.
 
 #### The Plan for the Next 12 Months
 
