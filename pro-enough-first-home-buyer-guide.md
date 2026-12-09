@@ -1362,7 +1362,7 @@ Running Figure 1's assumptions for a \$425,000 home against their \$2,150 rent (
 
 #### Credit Reports
 
-Both pull their three reports at AnnualCreditReport.com. Priya's are clean. Sam's show a medical collection for \$310 from an urgent care visit that his insurer actually paid. He disputes it with the bureaus, attaching his explanation of benefits, and it's removed within a month. Sam's utilization drops from 48% to 8% after paying down the card.
+Both pull their three reports at AnnualCreditReport.com. Priya's are clean. Sam's show an unpaid medical collection for \$680 from an urgent care visit that his insurer actually paid (the three bureaus voluntarily stopped reporting medical collections under \$500 in 2023, so larger errors are the ones that still show up). He disputes it with the bureaus, attaching his explanation of benefits, and it's removed within a month. Sam's utilization drops from 48% to 8% after paying down the card.
 
 When their lender pulls credit at pre-approval, Priya's middle score is 752 and Sam's is 721. Their lender prices the loan on the lower middle score, so Sam's 721 matters; before the paydown and dispute, it would have been noticeably lower.
 
