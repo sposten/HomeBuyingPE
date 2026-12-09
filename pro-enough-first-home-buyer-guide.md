@@ -1257,7 +1257,7 @@ Speed matters, because banks can sometimes recall a wire if they act before the 
 
 #### The Closing Disclosure and the 3-Day Rule
 
-Under TRID, your lender must give you the **Closing Disclosure (CD)**, a five-page form with the final loan terms and costs, at least **three business days before closing** (consummation). Use those days. Compare it line by line with your last Loan Estimate:
+Under TRID, your lender must ensure you receive the **Closing Disclosure (CD)**, a five-page form with the final loan terms and costs, at least **three business days before closing** (consummation). For the Closing Disclosure, TRID counts every calendar day except Sundays and federal legal holidays—so **Saturdays count**, unlike the general business-day rule for delivering the Loan Estimate. Use those days. Compare it line by line with your last Loan Estimate:
 
 - Loan amount, rate, P&I, loan type, whether you have a prepayment penalty.
 - Cash to close, and how it was calculated (down payment, closing costs, minus earnest money and credits).
@@ -1265,7 +1265,7 @@ Under TRID, your lender must give you the **Closing Disclosure (CD)**, a five-pa
 - Your seller credit, prorated property taxes and HOA dues.
 - Your name spelling and property address.
 
-A new three-business-day waiting period is required only for certain big changes: the APR rises beyond a small tolerance, the loan product changes (for example, fixed to adjustable), or a prepayment penalty is added. Other changes can be corrected without restarting the clock. The CFPB's Closing Disclosure explainer walks through every line.
+A new three-business-day waiting period is required only for three changes: the APR becomes inaccurate beyond TRID's tolerance (generally more than 1/8 of a percentage point for a regular loan, or 1/4 of a point for an irregular one; an APR that drops only because the finance charge dropped is usually still treated as accurate), the loan product changes (for example, fixed to adjustable), or a prepayment penalty is added. Other changes can be corrected without restarting the clock. The CFPB's Closing Disclosure explainer walks through every line.
 
 ```mermaid
 sequenceDiagram
@@ -1549,7 +1549,7 @@ During those weeks, average rates rose about a quarter point. Their lock protect
 
 #### The Closing Disclosure
 
-The Closing Disclosure arrives on Monday for a Thursday closing (they count: three business days). They compare it with the final Loan Estimate line by line and find one error: the \$6,000 seller credit is missing from the "Calculating Cash to Close" table. They email the loan officer, who corrects it within hours. Because the change *lowers* their cash to close and doesn't raise the APR, change the loan product or add a prepayment penalty, no new three-day wait is needed.
+The Closing Disclosure arrives on Monday for a Thursday closing (they count: three business days). They compare it with the final Loan Estimate line by line and find one error: the \$6,000 seller credit is missing from the "Calculating Cash to Close" table. They email the loan officer, who corrects it within hours. Because the change *lowers* their cash to close and doesn't make the APR inaccurate, change the loan product or add a prepayment penalty, no new three-day wait is needed.
 
 #### The Phishing Email
 
@@ -1736,7 +1736,7 @@ flowchart TD
 | **Insurance quote is far higher than expected, or nobody will write a policy** | Roof age, location risk, claims history | Get quotes from more insurers or an independent agent; ask about roof certification or mitigation discounts; use an insurance contingency if you have one; recompute DTI |
 | **Title problem** | Unreleased old lien, missing heir, survey issue | The seller and title company usually must clear it; it may delay closing; ask for an extension in writing |
 | **Condo project isn't eligible for your loan** | Reserves, litigation, investor concentration | Ask the lender about other loan programs; use your HOA document or financing contingency |
-| **Closing Disclosure has errors** | Missing credits, wrong fees, wrong names | Flag it immediately; most corrections don't restart the three-day clock unless the APR rises beyond tolerance, the loan product changes or a prepayment penalty is added |
+| **Closing Disclosure has errors** | Missing credits, wrong fees, wrong names | Flag it immediately; most corrections don't restart the three-day clock unless the APR becomes inaccurate beyond tolerance, the loan product changes or a prepayment penalty is added |
 | **Wiring instructions "changed"** | Fraud attempt | Don't wire. Call the title company at a verified number; report to ic3.gov (§28) |
 | **Final walk-through shows damage or missing items** | Moving damage; seller took fixtures | Document with photos; negotiate a repair, credit, or escrow holdback before signing (§29) |
 | **Closing is delayed** | Lender, title, seller's move or payoff | Confirm your lock, your rate-extension costs, your lease end date and movers; get a written extension |
@@ -1906,7 +1906,7 @@ Print one per house. Score 1 (bad) to 5 (great); write ages and costs.
 | USDA guarantee fees | 1% upfront, 0.35% annual | USDA Rural Development |
 | PMI cancellation | Request at 80% of original value; automatic at 78% | Homeowners Protection Act |
 | Loan Estimate timing | Within 3 business days of application | CFPB (TRID) |
-| Closing Disclosure timing | At least 3 business days before closing | CFPB (TRID) |
+| Closing Disclosure timing | Received at least 3 business days before closing (Mon–Sat, excl. federal holidays) | CFPB (TRID) |
 | Lead paint (pre-1978) | Disclosure + pamphlet + 10-day testing opportunity | EPA/HUD |
 | Radon action level | Fix at 4 pCi/L or more; consider at 2–4 | EPA |
 | Mortgage interest deduction limit | \$750,000 acquisition debt | IRS Pub. 936 |
