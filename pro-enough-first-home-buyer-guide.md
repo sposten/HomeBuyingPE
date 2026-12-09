@@ -1350,7 +1350,7 @@ Running Figure 1's assumptions for a \$425,000 home against their \$2,150 rent (
 #### The Plan for the Next 12 Months
 
 - **Practice payment:** their projected all-in cost for a \$425,000 home (PITI plus PMI, maintenance and extra utilities) is about \$3,900 a month versus \$2,150 rent, so they move the \$1,750 difference into a high-yield savings account every month. It's tight in month one, then fine. In twelve months it adds \$21,000 to savings.
-- **Cash:** they start with \$47,000 saved. With the practice payment and a tax refund, they reach **\$68,000** a year later. Priya's parents offer an **\$8,000 gift**.
+- **Cash:** they start with \$44,000 saved. With the \$21,000 practice payment, a tax refund and savings interest, they reach **\$68,000** a year later. Priya's parents offer an **\$8,000 gift**.
 - **Credit:** Sam's credit card utilization is high from a recent move. They pay it down and stop applying for anything new.
 - **Documents:** they start the folder from §8.
 
@@ -1414,7 +1414,7 @@ Before touring, they write their list:
 | 3 bedrooms (one becomes an office) | Garage | Special Flood Hazard Area |
 | Commute under 35 minutes for both | Updated kitchen | HOA with special assessments pending |
 | Yard (fenced or fenceable) | Second full bath | Foundation repairs needed |
-| All-in cost under \$3,300 | Walkable to a park | Price above \$430,000 |
+| Monthly lender payment (PITI + PMI) under \$3,300 | Walkable to a park | Price above \$430,000 |
 
 #### House One: The Bidding War
 
