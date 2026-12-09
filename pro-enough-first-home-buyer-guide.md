@@ -736,7 +736,7 @@ If you'd rather use a spreadsheet *(the Pro Enough Guide to Spreadsheets builds 
 | B4 | `=PMT(B2/12, B3*12, -B1)` | Monthly P&I (2544.78) |
 | B5 | `=IPMT(B2/12, 1, B3*12, -B1)` | Interest in month 1 (2231.25) |
 | B6 | `=PPMT(B2/12, 1, B3*12, -B1)` | Principal in month 1 (313.53) |
-| B7 | `=CUMIPMT(B2/12, B3*12, 1, 12, B1, 0)` | Interest in year 1 (shown as a negative number) |
+| B7 | `=CUMIPMT(B2/12, B3*12, B1, 1, 12, 0)` | Interest in year 1 (−26,651.91, shown as a negative number) |
 
 > **Try It Yourself (15 mins):** Run the script, then change `loan` and `rate` to your own numbers. Add property tax (your county's rate × price ÷ 12) and an insurance quote to `pay` and print your all-in payment. Then divide by your gross monthly income. Are you under 28%?
 
